@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="practice1.css">
+    <link rel="stylesheet" href="https://unpkg.com/sheryjs/dist/Shery.css" /> <!-- Recommended -->
+
+</head>
+<body>
+    <div id="main">
+          <div id="home">
+            <div id="nav">
+                <img class  = "magnet" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQwAAACUCAMAAABREOc7AAAAYFBMVEX///8AAAD6+vrDw8OlpaX19fUxMTE2NjZ7e3sbGxvU1NQsLCwNDQ3m5uYJCQlYWFjd3d3Jycm9vb2zs7Ps7OxgYGAmJiY+Pj6RkZGfn59ycnKCgoJNTU1FRUVmZmZSUlIdpRljAAAIOklEQVR4nO2baZerqhKGEyPtkDbiPJv//y+vRimKQTpJ5/ZZ65x6Pu0O80tRQOE+nQiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIAiCIIj/C3FfbcR/0ZrX1s3K1/AXrb3M5XreuPxFa164t9b/RWsvcwn+ETHCv2jtZUgMBImBIDEQJAaCxECQGAgSA0FiIP5lYnjM+0VpQ4wyzmL+TI0ej7PsqZyozCtieEmc8fL5ypNimKs0nYciUROWIW3ETCtSJnxjK6GIwYqwuk9NM1a97+5FWfTpkrEZ077jZrf2JmQdjCWrbEgMhrGMzO/TcWqm+9w+d4Usxmu0Vx5dU8XOL029o1flB9eNiGlilCFUt1Y4m4MU8B7l/L7eMy19b6Le5p/7VRB8pTEWIwowkW5fl1Q2cKsb/0cp8rMGHjdcRm+GGNCKJkar13dO7dbh9UbOu2qYovFFjLKrt39PihgaqhhxY2TInVLwu6XOEHoPYnw/Kca3tZOF6RK8PLJkjHyc8wv6IxUenxWDmbOyMGt+ABcovmwlthbfEuOAQTcO1tm00HKKzt2vMv1ZMRLT7h40lwNf7XX2iVyajz8rBjK2fdpuT+S0zdSTYvD5qP4vi5muVfoHs7Nw558V4xxiV+91h1ostvEBMcpDLc7nwHoUsq5aQcU+K8a59Z5s+dz9XgyHFstKsfgNpvTo1kxqD9tfihEFV/UHuXGWSktRNcyTklNsxjYxGpcYwvp85dfb9Ut1B5UpxoiSw3g9syQ57lTyCzHGPFkr5APuE5St0K8DZ95Cid1XcCBGWvCkVA5d9zLBiGlGZaKWP4ZW4H3W2GEvspe99FkXUSaI37eMRmb2WjnIdv8tljln5FcH6Udyixg3tM5AjNSc4xNeJHUnf70gOfQS0PtIOZgl6frbtd0s7i0xVCss5GrZf5EmORxUORli3Cp8kHWLwaHFQDnTJlKkQi2RQcvaIbVclsosKnlHjFnLKb3l1oUYbEV/9YClXmeaGLdecXpuMWBtfmmdZrA+JzUBXJDxKBUHHbT8hhijcV3qIOnxJ5wMAyOn1ikphnZOd4rBUlHKcA2JWImRcmHyxDG8MS8OyLbeEMOyi4u0+tHWcV9PXFRaeYoYkZbVKUYmmgvN05WwvVtnLVEYBTCvi1FZbmUFHlMi/NhkOQkKIxofMwdijFo2pxiwL+mX4BPa1JW1LMYSHV+wH2N8WQybuKWYj3U/ycQQU99ELPftlAhi6HdvpxiiDtu0eCLxjmdCLNzZHXx5XQzLdEjHtQYmilpI830zEJNaF4oYunNxiiHSOtsdRAQsxtJSorVEh34jxmSLJ8F8rMZ5dF1VaRUxjAodYjBxXbU6AL4nTtgjO+X7uBhgh0rBp8XQXcYHxGiwe/hnxKjeE8MI+7rEgDS3GLifn14m2b5HBM5l8rwYnVsMUeHblqGcTUVt4YccaCaueE4Huh45c+0ya8d3iwFbsDmXEFq1zrO4kSmWIcYSHMcEXxKDi6OUbT7gFrkeLOWZKLso5JjEKQZsCoFFe1hClqGBSSkOFObH/ZoAO+ZxdLx+iAHG2VtMTUzH9zrfpbAhwy0aHIsBF9/WLAVXE8vQYFru2GwS0aXZ6UFjCHDoUwBN7pbq6oIYVPRIuzty2suZYiTiQGKZfpim4fg4rjkbuMAZNwQPxY/B+vUVKIOM/ZYbzlKTYRriNL4HbeDeFhkta69qx2Kw43smei4x1pAnUtS7ycmHi7SubYvC9WD9+rm9AJexb84JRCn0CZGxnM2mk+goZ7GcPLHmx2LIp6/IcFIezPO3NjR5hddGU4qZPAdKAlstaQTjkC8xPe6mtBiQX4YlO8WIMrl77H2TMZYWW5H3cC0D6o1DDA7aB4Ya8hliVIaWyCCk7q/kMAM0HXz7+Sq6mcuYAnreQa8SsB3xWuaU3qD0pRbipsjhl3OfgXHwffmkcnAOMWBzXUN7mgEksidTDkPzMhR61eMMKGoahfk2UO7DjFfbjDNUQ7+LlnToTVIeYVHwd2ova1Yv9md0xII+o8euZnjsoixroeV6EANwiIFt81x18aMXl30S0MNiFBYP6yjzAQURG6O6Qiaer2nftsM8ohD1bkn4wFhXQ9u24R3lQpE1HJM+B9UczrPy+iDv4Wjqlqbv8zxXyhux0NclhvTYK1PVh/0c7H32cLPROPfhnCrBZXMf01/BtadG4QvUJ43l3q38jb1yfHaBgwUXZ05YJ04xTra3E/+Znpw7S23l5CogpidxvARqj9qFI+ekRLd9R075JOAW45SaZYUHc9WvbgVAcqwGOlY4htioOznyajrabdaRc5At/yDGyfI5xe6kPev3CBu2M/IKn+3THil73mE4ptEPbKyr7TlTfZV6vj2n0vJPYpzM7tf7GmPtQae1RwdM0to+Srj6qiH55icwK8ZnR8sYi9GWc7BEWnOLlZ8n/8lD105n9Czdm2KF1ezrznFNZ3llFOiNQWa2Lz9sI1wPKoa8aWFdpLwzHqu1j9B+FuOUhboFgHeMB736ZRM++lRlJynUKapyi3Zloa/PPj8ICy1HBkWOtDgMwMc+rrVuM61KMU7X/zcqswE3N6HrzZKkSaF/zGirL26FcTdtfGBGS81yld+7o2wrjBf9nnd0Zlw/0fTnNWt0by/cUHf/7DJzP2cwftn7n7ZZ4qlJRSWkGg+HpneKMZ7lGS9dH8Z6rIwfcPbj97OMlTyOk58zrk2zkj2R8YdKyqS0VrL15KmuEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARBEARB/Df5Hy2TckVvOkv3AAAAAElFTkSuQmCC" alt="loaded">
+                <div id="right">
+                    <a href="">our showreel</a>
+                    <a href="">menu</a>
+                    <i class="bi bi-menu-button-wide magnet"></i>
+                </div>
+            </div>
+            <div id="homemain">
+                <h1> We Make It Happen</h1> 
+                <div id="heading">
+                    <h1 class ="hvr">Website</h1>
+                    <h1 class ="hvr">Apps</h1>
+                    <h1 class ="hvr">Branding</h1>
+                </div>
+
+            </div>
+            <div id="homelast">
+                <p>Leading digital egency with solid design and development<br>expertise.
+                We build readymade, websites,mobile applications, <br>and elaborate with bussiness services.</p>
+            </div>
+            
+        </div>
+        <div id="featured">
+            <div class="fheading">
+                <h1>featured</h1>
+                <h1>projects</h1>
+            </div>
+            <div id="fimages">
+                <div id="fleft">
+                    <div class="fleftelm">
+                        <h3>Riyadh</h3>
+                        <h1>official website of riyadh saudi arabia's capital.</h1>
+                        <h4>designn develop product</h4>
+                    </div>
+                    <div class="fleftelm">
+                        <h3>Riyadh</h3>
+                        <h1>official website of riyadh saudi arabia's capital.</h1>
+                        <h4>designn develop product</h4>
+                    </div>
+                    <div class="fleftelm">
+                        <h3>Riyadh</h3>
+                        <h1>official website of riyadh saudi arabia's capital.</h1>
+                        <h4>designn develop product</h4>
+                    </div>
+                    <div class="fleftelm last">
+                        <h3>Riyadh</h3>
+                        <h1>official website of riyadh saudi arabia's capital.</h1>
+                        <h4>designn develop product</h4>
+                    </div>
+                </div>
+                <div id="fright">
+                    <div class="img">
+                        <img src= "https://plus.unsplash.com/premium_photo-1673545518947-ddf3240090b1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29mZmVlfGVufDB8fDB8fHww" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="btndiv">
+                  <button>Viewa all products</button>
+            </div>
+        </div> 
+
+        <div id="dev">
+            <h1>Delopment and design resources</h1>
+            <p>We regularly release design courses,offers advice to newble designer, walk you through creating awsome effects, and share source files.</p>
+        </div>
+        <div id="slides">
+            <div class="slide">
+                <div class="img">
+                    <img src="C:\Users\vishal\Pictures\Screenshots\Screenshot 2025-08-25 222046.png" alt="slide image">
+                </div>
+                <div class="tag">Design courses</div>
+                <h3>How to make Epic website // frontend development</h3>
+            </div>
+            <div class="slide">
+                <div class="img">
+                    <img src="C:\Users\vishal\Pictures\Screenshots\Screenshot 2025-08-25 222101.png" alt="slide image">
+                </div>
+                <div class="tag">Design courses</div>
+                <h3>How to make Epic website // frontend development</h3>
+            </div>
+            <div class="slide">
+                <div class="img">
+                    <img src="C:\Users\vishal\Pictures\Screenshots\Screenshot 2025-01-25 144325.png" alt="slide image">
+                </div>
+                <div class="tag">Design courses</div>
+                <h3>How to make Epic website // frontend development</h3>
+            </div> 
+           
+        </div>
+        <div class="btndiv">
+            <button>Viewa all products</button>
+        </div>
+    
+    </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.155.0/three.min.js"
+        integrity="sha512-auFmPm+de880vk/c+bgBmuOnQ7BM28z7zPWmepVgX8737t75OHZjElOnQqERwP8cE4DIyCJ+gb1kE0b/eLWcnA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/gh/automat/controlkit.js@master/bin/controlKit.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script  type="text/javascript"  src="https://unpkg.com/sheryjs/dist/Shery.js"></script> <!-- Recommended -->
+
+    <script src="practice1.js"></script>
+        
+</body>
+</html>
